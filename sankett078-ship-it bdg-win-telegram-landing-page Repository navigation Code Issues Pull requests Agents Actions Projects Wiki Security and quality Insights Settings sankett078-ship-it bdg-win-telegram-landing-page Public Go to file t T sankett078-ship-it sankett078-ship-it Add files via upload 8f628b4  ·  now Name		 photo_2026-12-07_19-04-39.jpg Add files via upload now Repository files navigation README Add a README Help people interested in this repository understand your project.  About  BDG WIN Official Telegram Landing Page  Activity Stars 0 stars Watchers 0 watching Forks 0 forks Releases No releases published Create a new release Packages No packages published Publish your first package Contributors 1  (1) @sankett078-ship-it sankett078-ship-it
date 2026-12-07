@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1a">
+  <title>GURUJI OFFICIAL | Telegram Community</title>
+  <meta name="description" content="Join the GURUJI OFFICIAL Telegram community for team announcements and community updates.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080d1a;
+      color: #ffffff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .background-glow {
+      position: fixed;
+      width: 420px;
+      height: 420px;
+      background: #176bff;
+      filter: blur(180px);
+      opacity: 0.18;
+      top: -150px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+
+    header {
+      width: 100%;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #e8c45a;
+    }
+
+    .brand span {
+      color: #f0cc66;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 75px 20px 60px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 9px 17px;
+      border: 1px solid rgba(63,153,255,0.4);
+      background: rgba(25,105,255,0.12);
+      border-radius: 30px;
+      color: #83bdff;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.12;
+      font-weight: 900;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, #f5d36e, #ffffff, #7db8ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .description {
+      max-width: 620px;
+      margin: 0 auto 34px;
+      color: #aebbd0;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .join-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 17px 32px;
+      border-radius: 12px;
+      background: linear-gradient(100deg, #168cff, #6557ff);
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      box-shadow: 0 10px 35px rgba(35,115,255,0.3);
+      transition: 0.25s;
+    }
+
+    .join-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(35,115,255,0.45);
+    }
+
+    .telegram-icon {
+      font-size: 22px;
+    }
+
+    .small-note {
+      color: #8290a7;
+      font-size: 12px;
+      margin-top: 17px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 75px;
+      text-align: left;
+    }
+
+    .feature-card {
+      background: linear-gradient(145deg, #111d32, #0c1424);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 16px;
+      padding: 25px 20px;
+    }
+
+    .feature-icon {
+      font-size: 27px;
+      margin-bottom: 16px;
+    }
+
+    .feature-card h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .feature-card p {
+      color: #9aa9bf;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .community-note {
+      margin-top: 45px;
+      padding: 24px;
+      border-radius: 16px;
+      border: 1px solid rgba(240,204,102,0.2);
+      background: rgba(240,204,102,0.05);
+      color: #c4cbd7;
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+      padding: 25px 15px;
+      color: #75839a;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 650px) {
+      main {
+        padding-top: 55px;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+        margin-top: 50px;
+      }
+
+      .description {
+        font-size: 15px;
+      }
+
+      .join-button {
+        width: 100%;
+        max-width: 330px;
+      }
+
+      header {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="background-glow"></div>
+
+  <header>
+    <div class="brand">
+      <img src="photo_2026-12-07_19-04-39.jpg" alt="Guruji Official Logo">
+      <div>GURUJI <span>OFFICIAL</span></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="tag">✦ WELCOME TO OUR COMMUNITY ✦</div>
+
+    <h1>
+      CONNECT WITH<br>
+      <span>GURUJI OFFICIAL</span>
+    </h1>
+
+    <p class="description">
+      Be a part of our community. Join our official Telegram group
+      for team announcements, important updates and community communication.
+    </p>
+
+    <a class="join-button"
+       href="https://t.me/+sjDnnROWuvMzNjhl"
+       target="_blank"
+       rel="noopener noreferrer">
+      <span class="telegram-icon">➤</span>
+      JOIN TELEGRAM COMMUNITY
+    </a>
+
+    <p class="small-note">
+      Tap the button above to join our Telegram community.
+    </p>
+
+    <section class="features">
+      <div class="feature-card">
+        <div class="feature-icon">📢</div>
+        <h3>Latest Updates</h3>
+        <p>Stay informed with important team announcements and community news.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Community Support</h3>
+        <p>Connect with the community and stay updated with shared information.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔔</div>
+        <h3>Stay Connected</h3>
+        <p>Get community communication and updates directly through Telegram.</p>
+      </div>
+    </section>
+
+    <div class="community-note">
+      <strong>IMPORTANT:</strong> GURUJI OFFICIAL is a community updates page.
+      Please verify information independently. No income or profit is guaranteed.
+    </div>
+  </main>
+
+  <footer>
+    © 2026 GURUJI OFFICIAL. All rights reserved.<br>
+    Official Community Updates
+  </footer>
+</body>
+</html>
